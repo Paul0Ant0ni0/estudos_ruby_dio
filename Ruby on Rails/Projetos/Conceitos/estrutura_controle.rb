@@ -1,5 +1,7 @@
 # Em Ruby, estruturas como if, unless e while NÃO criam um novo escopo de variável.
 # Por isso, variáveis definidas dentro desses blocos continuam acessíveis fora deles.
+# Times: Executa uma repetição determinado número de vezes
+# Do/While (fazer equanto): Cria um laço de repetição e só para quando a condição BREAK for verdadeira
 
 def tipo_almoco(dia)
 
@@ -172,13 +174,41 @@ def calculo(n, operacao)
 end
 
 
+def controle_times
+  # 6.times {print ' Hello World!'}
+  # 4.times do
+  #   puts "Olá, gafanhoto!"
+  # end
+  20.times do |contador|
+    puts "#{contador}"
+  end
+  
+end
+
+
+
+def controle_do_while
+  contador = 1
+  loop do
+    puts "#{contador};"
+
+    if contador == 20
+      puts "Terminou"
+      break
+    end 
+    # Incremento = contador = contador + 1
+    contador +=1 
+  end
+end
+
 def init_system
   # restaurante
   # boate_girls
   # calculo_imc
   # listar_livros
-  calculadora
-
+  # calculadora
+  # controle_times
+  controle_do_while
 
   
 end
